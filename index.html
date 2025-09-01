@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sankofa Radio Minnesota | African Music Radio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #4b0082, #000000, #111827);
+      color: white;
+    }
+
+    /* Header */
+    header {
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.7);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #a855f7;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: white;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #d8b4fe;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #d8b4fe;
+    }
+    .hero p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #d1d5db;
+    }
+
+    /* Sections */
+    section {
+      padding: 70px 20px;
+      text-align: center;
+    }
+    #listen {
+      background: rgba(76, 29, 149, 0.6);
+    }
+    #about {
+      max-width: 800px;
+      margin: auto;
+    }
+    #contact {
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    /* Section Titles */
+    section h3 {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: #d8b4fe;
+    }
+    section p {
+      font-size: 1.1rem;
+      color: #d1d5db;
+    }
+
+    /* Player */
+    iframe {
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      border: none;
+    }
+
+    /* Contact links */
+    a {
+      color: #a855f7;
+    }
+    a:hover {
+      color: #d8b4fe;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.7);
+      color: #9ca3af;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Sankofa Radio Minnesota</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#listen">Listen</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Feel the Rhythm of Africa</h2>
+    <p>Streaming the best African music 24/7 from Minnesota to the world.</p>
+  </section>
+
+  <!-- Player Section -->
+  <section id="listen">
+    <h3>🎶 Listen Live</h3>
+    <div>
+      <iframe 
+        src="https://widgets.caster.fm/em_player.php?jsinit=true&uid=518990&c=&t=purple" 
+        width="300" 
+        height="200" 
+        scrolling="no" 
+        allow="autoplay">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h3>About Us</h3>
+    <p>
+      Sankofa Radio Minnesota is your home for Afrobeat, Highlife, Hiplife, Gospel, Reggae, and more.
+      Our mission is to bring the heartbeat of Africa to your ears, celebrating culture, unity, and rhythm.
+    </p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h3>Contact Us</h3>
+    <p>Have questions, requests, or want to partner with us?</p>
+    <p>📧 Email: <a href="mailto:info@sankofaradiomn.com">info@sankofaradiomn.com</a></p>
+    <p>📞 Call: (612) 516-9712</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Sankofa Radio Minnesota | African Music Radio
+  </footer>
+</body>
+</html>
